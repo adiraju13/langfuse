@@ -376,3 +376,5 @@ This helps us to:
 The telemetry does not include raw traces, prompts, observations, scores, or dataset contents. We document the exact fields that are collected, where they are sent, and the implementation reference in our [telemetry docs](https://langfuse.com/self-hosting/security/telemetry).
 
 For Langfuse OSS, you can opt out by setting `TELEMETRY_ENABLED=false`.
+
+<!-- softlight warmup test -->
